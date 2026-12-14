@@ -35,8 +35,6 @@
     min-height:100vh; padding-bottom:76px;
     overflow-x:hidden; font-size:14px;
   }
-
-  /* ===== هدر ===== */
   header{
     background:linear-gradient(135deg,#131c2e,#0b1220);
     padding:14px 18px; border-bottom:1px solid var(--border);
@@ -60,14 +58,10 @@
   }
   .status-dot{width:8px; height:8px; border-radius:50%; background:var(--success);}
   .status-dot.offline{background:var(--danger);}
-
-  /* ===== محتوا ===== */
   main{padding:16px; max-width:640px; margin:0 auto;}
   .view{display:none;}
   .view.active{display:block; animation:fadeIn .25s ease;}
   @keyframes fadeIn{from{opacity:0; transform:translateY(6px);}to{opacity:1; transform:translateY(0);}}
-
-  /* ===== کارت ===== */
   .card{
     background:var(--surface); border:1px solid var(--border);
     border-radius:var(--radius); padding:16px; margin-bottom:12px;
@@ -81,8 +75,6 @@
     background:var(--primary); color:#fff; font-size:10px;
     padding:2px 7px; border-radius:99px; font-weight:700;
   }
-
-  /* ===== دکمه‌ها ===== */
   button{
     font-family:inherit; cursor:pointer; border:none;
     border-radius:10px; font-size:14px; font-weight:700;
@@ -102,8 +94,6 @@
   .btn-xs{padding:5px 9px; font-size:11px; border-radius:6px;}
   .btn-row{display:flex; gap:8px;}
   .btn-row > *{flex:1;}
-
-  /* ===== فرم ===== */
   input,select,textarea{
     font-family:inherit; width:100%;
     background:var(--surface2); border:1px solid var(--border);
@@ -120,8 +110,6 @@
   .field-row{display:flex; gap:8px;}
   .field-row > *{flex:1; margin-bottom:0;}
   .field-row{margin-bottom:10px;}
-
-  /* ===== اسکنر ===== */
   #scanner{
     position:fixed; inset:0; background:#000; z-index:100;
     display:none; flex-direction:column;
@@ -151,8 +139,6 @@
     text-align:center; color:#fff; font-size:13px;
     text-shadow:0 2px 8px #000; padding:0 20px;
   }
-
-  /* ===== لیست سبد ===== */
   .list{list-style:none; display:flex; flex-direction:column; gap:8px;}
   .list-item{
     background:var(--surface2); border-radius:10px; padding:12px;
@@ -177,8 +163,6 @@
     border:1px solid var(--border);
   }
   .qty-num{min-width:22px; text-align:center; font-weight:700;}
-
-  /* ===== جمع کل ===== */
   .total-bar{
     position:fixed; bottom:76px; left:0; right:0;
     background:var(--surface); border-top:1px solid var(--border);
@@ -188,8 +172,6 @@
   }
   .total-label{font-size:11px; color:var(--text-dim);}
   .total-amount{font-size:19px; font-weight:800; color:var(--primary-light);}
-
-  /* ===== نوار پایین ===== */
   nav{
     position:fixed; bottom:0; left:0; right:0; height:76px;
     background:var(--surface); border-top:1px solid var(--border);
@@ -204,13 +186,9 @@
   }
   nav button.active{color:var(--primary-light);}
   nav button .icon{font-size:20px;}
-
-  /* ===== خالی ===== */
   .empty{text-align:center; padding:36px 16px; color:var(--text-dim);}
   .empty .icon{font-size:44px; margin-bottom:10px; opacity:.4;}
   .empty .msg{font-size:13px;}
-
-  /* ===== آمار ===== */
   .stats-grid{display:grid; grid-template-columns:1fr 1fr; gap:10px;}
   .stat-box{
     background:var(--surface2); border-radius:12px; padding:14px;
@@ -222,8 +200,6 @@
   .stat-value.red{color:var(--danger);}
   .stat-value.blue{color:var(--primary-light);}
   .stat-sub{font-size:10px; color:var(--text-muted); margin-top:3px;}
-
-  /* ===== Toast ===== */
   .toast{
     position:fixed; bottom:160px; left:50%;
     transform:translateX(-50%) translateY(20px);
@@ -236,8 +212,6 @@
   }
   .toast.show{opacity:1; transform:translateX(-50%) translateY(0);}
   .toast.error{background:var(--danger);}
-
-  /* ===== مودال ===== */
   .modal-bg{
     position:fixed; inset:0; background:rgba(0,0,0,.7);
     display:none; align-items:flex-end; justify-content:center;
@@ -260,8 +234,6 @@
     width:32px; height:32px; padding:0; border-radius:50%;
     font-size:16px;
   }
-
-  /* ===== تب‌ها ===== */
   .tabs{
     display:flex; gap:6px; margin-bottom:12px;
     background:var(--surface2); padding:4px; border-radius:10px;
@@ -271,8 +243,6 @@
     padding:9px; font-size:12px; border-radius:7px;
   }
   .tabs button.active{background:var(--primary); color:#fff;}
-
-  /* ===== فاکتور ===== */
   .invoice-card{
     background:var(--surface2); border-radius:10px;
     padding:12px; margin-bottom:8px; border:1px solid var(--border);
@@ -290,8 +260,6 @@
   .tag-nasiye{background:var(--danger); color:#fff;}
   .tag-naghd{background:var(--info); color:#000;}
   .tag-card{background:var(--primary); color:#fff;}
-
-  /* ===== جدول گزارش ===== */
   .report-row{
     display:flex; justify-content:space-between;
     padding:10px 0; border-bottom:1px solid var(--border);
@@ -320,7 +288,6 @@
 
 <main>
 
-  <!-- ============ نمای داشبورد ============ -->
   <section id="view-dashboard" class="view active">
     <div class="card">
       <div class="card-title">📊 گزارش امروز <span class="badge" id="todayDate"></span></div>
@@ -347,19 +314,16 @@
         </div>
       </div>
     </div>
-
     <div class="card">
       <div class="card-title">⚠️ کالاهای رو به اتمام</div>
       <div id="lowStockList"></div>
     </div>
-
     <div class="card">
       <div class="card-title">🕐 آخرین فاکتورها</div>
       <div id="recentInvoices"></div>
     </div>
   </section>
 
-  <!-- ============ نمای فروش ============ -->
   <section id="view-sale" class="view">
     <div class="card">
       <div class="card-title">📷 بارکدخوان</div>
@@ -368,7 +332,6 @@
       <input id="manualBarcode" placeholder="مثلاً 6260000000001" inputmode="numeric" style="direction:ltr; text-align:center; margin-bottom:8px;" />
       <button class="btn-ghost" id="btnManualAdd" style="width:100%;">افزودن دستی</button>
     </div>
-
     <div class="card">
       <div class="card-title">🛒 سبد فروش <span class="badge" id="cartCount">۰</span></div>
       <ul class="list" id="cartList"></ul>
@@ -376,20 +339,16 @@
         <div class="icon">🛍️</div>
         <div class="msg">سبد خالی است</div>
       </div>
-      <button class="btn-success" id="btnCheckout" style="margin-top:12px; display:none;">
-        ✅ ثبت فاکتور
-      </button>
+      <button class="btn-success" id="btnCheckout" style="margin-top:12px; display:none;">✅ ثبت فاکتور</button>
     </div>
   </section>
 
-  <!-- ============ نمای کالاها و انبار ============ -->
   <section id="view-products" class="view">
     <div class="tabs">
       <button class="active" data-tab="products-list">لیست کالاها</button>
       <button data-tab="products-add">افزودن کالا</button>
       <button data-tab="products-in">ورود کالا</button>
     </div>
-
     <div id="tab-products-list" class="tab-content">
       <div class="card">
         <div class="card-title">📦 لیست کالاها <span class="badge" id="productCount">۰</span></div>
@@ -397,7 +356,6 @@
         <ul class="list" id="productList"></ul>
       </div>
     </div>
-
     <div id="tab-products-add" class="tab-content" style="display:none;">
       <div class="card">
         <div class="card-title">➕ افزودن / ویرایش کالا</div>
@@ -423,47 +381,41 @@
             <input id="pSell" type="number" placeholder="۰" style="direction:ltr; text-align:center;" />
           </div>
         </div>
-        <label>حد هشدار موجودی (وقتی کمتر از این شد، هشدار بده)</label>
+        <label>حد هشدار موجودی</label>
         <input id="pMin" type="number" placeholder="۵" style="direction:ltr; text-align:center;" />
         <button class="btn-primary" id="btnSaveProduct">💾 ذخیره کالا</button>
       </div>
     </div>
-
     <div id="tab-products-in" class="tab-content" style="display:none;">
       <div class="card">
         <div class="card-title">📥 ثبت ورود کالا (خرید از عمده‌فروش)</div>
         <label>بارکد کالا</label>
-        <input id="inBarcode" placeholder="بارکد را اسکن یا وارد کنید" inputmode="numeric" style="direction:ltr; text-align:center;" />
+        <input id="inBarcode" placeholder="بارکد را وارد کنید" inputmode="numeric" style="direction:ltr; text-align:center;" />
         <label>تعداد اضافه شده</label>
         <input id="inQty" type="number" placeholder="مثلاً ۲۰" style="direction:ltr; text-align:center;" />
-        <label>قیمت خرید واحد (اختیاری — برای به‌روزرسانی)</label>
+        <label>قیمت خرید واحد (اختیاری)</label>
         <input id="inPrice" type="number" placeholder="اختیاری" style="direction:ltr; text-align:center;" />
         <button class="btn-success" id="btnStockIn">📥 ثبت ورود</button>
       </div>
     </div>
   </section>
 
-  <!-- ============ نمای فاکتورها ============ -->
   <section id="view-invoices" class="view">
     <div class="tabs">
       <button class="active" data-tab="inv-list">فاکتورها</button>
       <button data-tab="inv-customers">مشتری‌های نسیه</button>
     </div>
-
     <div id="tab-inv-list" class="tab-content">
       <div class="card">
         <div class="card-title">🧾 فاکتورهای ثبت‌شده</div>
         <button class="btn-primary" id="btnSync">🔄 همگام‌سازی با سرور</button>
-        <div style="text-align:center; font-size:11px; color:var(--text-dim); margin-top:8px;">
-          فاکتورهای «در انتظار ارسال» با کلیک ارسال می‌شوند
-        </div>
+        <div style="text-align:center; font-size:11px; color:var(--text-dim); margin-top:8px;">فاکتورهای «در انتظار ارسال» با کلیک ارسال می‌شوند</div>
       </div>
       <div class="card">
         <div class="card-title">لیست فاکتورها</div>
         <div id="invoiceList"></div>
       </div>
     </div>
-
     <div id="tab-inv-customers" class="tab-content" style="display:none;">
       <div class="card">
         <div class="card-title">👤 افزودن مشتری</div>
@@ -486,7 +438,6 @@
     </div>
   </section>
 
-  <!-- ============ نمای گزارش و پشتیبان ============ -->
   <section id="view-reports" class="view">
     <div class="card">
       <div class="card-title">📈 گزارش‌های ساده</div>
@@ -497,29 +448,17 @@
       </div>
       <div id="reportContent"></div>
     </div>
-
     <div class="card">
       <div class="card-title">💾 پشتیبان‌گیری و انتقال</div>
       <div style="font-size:12px; color:var(--text-dim); margin-bottom:10px; line-height:1.7;">
         فایل پشتیبان برای انتقال بین گوشی‌ها یا ورود به نرم‌افزارهای حسابداری دیگر استفاده می‌شود.
       </div>
-      <button class="btn-ghost" id="btnExportJSON" style="width:100%; margin-bottom:8px;">
-        📤 خروجی کامل (JSON — پشتیبان اصلی)
-      </button>
-      <button class="btn-ghost" id="btnExportProductsCSV" style="width:100%; margin-bottom:8px;">
-        📤 خروجی کالاها (CSV — برای اکسل)
-      </button>
-      <button class="btn-ghost" id="btnExportInvoicesCSV" style="width:100%; margin-bottom:8px;">
-        📤 خروجی فاکتورها (CSV — برای اکسل)
-      </button>
-      <button class="btn-ghost" id="btnImportJSON" style="width:100%; margin-bottom:8px;">
-        📥 ورود فایل پشتیبان (JSON)
-      </button>
-      <button class="btn-ghost" id="btnImportProductsCSV" style="width:100%;">
-        📥 ورود کالاها (CSV)
-      </button>
+      <button class="btn-ghost" id="btnExportJSON" style="width:100%; margin-bottom:8px;">📤 خروجی کامل (JSON — پشتیبان اصلی)</button>
+      <button class="btn-ghost" id="btnExportProductsCSV" style="width:100%; margin-bottom:8px;">📤 خروجی کالاها (CSV — برای اکسل)</button>
+      <button class="btn-ghost" id="btnExportInvoicesCSV" style="width:100%; margin-bottom:8px;">📤 خروجی فاکتورها (CSV — برای اکسل)</button>
+      <button class="btn-ghost" id="btnImportJSON" style="width:100%; margin-bottom:8px;">📥 ورود فایل پشتیبان (JSON)</button>
+      <button class="btn-ghost" id="btnImportProductsCSV" style="width:100%;">📥 ورود کالاها (CSV)</button>
     </div>
-
     <div class="card">
       <div class="card-title">⚙️ تنظیمات</div>
       <label>نام فروشگاه</label>
@@ -532,7 +471,6 @@
 
 </main>
 
-<!-- نوار جمع کل -->
 <div class="total-bar" id="totalBar" style="display:none;">
   <div>
     <div class="total-label">جمع کل</div>
@@ -541,7 +479,6 @@
   <button class="btn-primary" style="width:auto;" id="btnCheckout2">ثبت</button>
 </div>
 
-<!-- نوار پایین -->
 <nav>
   <button class="active" data-view="dashboard"><span class="icon">📊</span>داشبورد</button>
   <button data-view="sale"><span class="icon">📷</span>فروش</button>
@@ -550,7 +487,6 @@
   <button data-view="reports"><span class="icon">📈</span>گزارش</button>
 </nav>
 
-<!-- اسکنر -->
 <div id="scanner">
   <video id="scannerVideo" autoplay playsinline muted></video>
   <div class="scan-frame"></div>
@@ -561,7 +497,6 @@
   <div class="scan-hint" id="scannerHint">در حال راه‌اندازی دوربین...</div>
 </div>
 
-<!-- مودال پرداخت -->
 <div class="modal-bg" id="checkoutModal">
   <div class="modal">
     <h3>💳 نوع پرداخت <button id="btnCloseCheckout">✕</button></h3>
@@ -582,7 +517,6 @@
   </div>
 </div>
 
-<!-- مودال انتخاب مشتری برای نسیه -->
 <div class="modal-bg" id="customerModal">
   <div class="modal">
     <h3>👤 انتخاب مشتری <button id="btnCloseCustomer">✕</button></h3>
@@ -593,9 +527,6 @@
 <div class="toast" id="toast"></div>
 
 <script>
-/* =========================================================
-   ابزارهای پایه
-   ========================================================= */
 const $ = s => document.querySelector(s);
 const $$ = s => document.querySelectorAll(s);
 const fmt = n => Number(n||0).toLocaleString('fa-IR') + ' تومان';
@@ -617,28 +548,19 @@ function toast(msg, isError=false){
   toastTimer = setTimeout(()=>el.classList.remove('show'), 2200);
 }
 
-/* =========================================================
-   IndexedDB
-   ========================================================= */
 let db;
 function openDB(){
   return new Promise((resolve, reject) => {
-    const req = indexedDB.open('HesabyarDB', 2);
+    const req = indexedDB.open('KasebDB', 2);
     req.onupgradeneeded = e => {
       const d = e.target.result;
       if(!d.objectStoreNames.contains('products')){
         const s = d.createObjectStore('products', {keyPath:'barcode'});
         s.createIndex('name','name');
       }
-      if(!d.objectStoreNames.contains('invoices')){
-        d.createObjectStore('invoices', {keyPath:'id', autoIncrement:true});
-      }
-      if(!d.objectStoreNames.contains('customers')){
-        d.createObjectStore('customers', {keyPath:'id', autoIncrement:true});
-      }
-      if(!d.objectStoreNames.contains('settings')){
-        d.createObjectStore('settings', {keyPath:'key'});
-      }
+      if(!d.objectStoreNames.contains('invoices')) d.createObjectStore('invoices', {keyPath:'id', autoIncrement:true});
+      if(!d.objectStoreNames.contains('customers')) d.createObjectStore('customers', {keyPath:'id', autoIncrement:true});
+      if(!d.objectStoreNames.contains('settings')) d.createObjectStore('settings', {keyPath:'key'});
     };
     req.onsuccess = () => { db = req.result; resolve(db); };
     req.onerror = () => reject(req.error);
@@ -674,21 +596,15 @@ function idbDel(store, key){
   });
 }
 
-/* =========================================================
-   وضعیت
-   ========================================================= */
 const state = {
   cart: [],
   products: [],
   invoices: [],
   customers: [],
-  settings: { storeName:'فروشگاه من', lowStockThreshold: 5 },
-  pendingPayment: null
+  settings: { storeName:'فروشگاه من', lowStockThreshold: 5 }
 };
 
-/* =========================================================
-   ناوبری
-   ========================================================= */
+/* ===== ناوبری ===== */
 $$('nav button').forEach(btn => {
   btn.addEventListener('click', () => {
     $$('nav button').forEach(b => b.classList.remove('active'));
@@ -703,7 +619,6 @@ $$('nav button').forEach(btn => {
   });
 });
 
-/* تب‌های داخلی */
 $$('.tabs').forEach(tabs => {
   tabs.querySelectorAll('button').forEach(btn => {
     btn.addEventListener('click', () => {
@@ -720,9 +635,7 @@ $$('.tabs').forEach(tabs => {
   });
 });
 
-/* =========================================================
-   بارکدخوان
-   ========================================================= */
+/* ===== بارکدخوان ===== */
 let codeReader = null, scanning = false;
 async function startScanner(){
   const cont = $('#scanner'), video = $('#scannerVideo'), hint = $('#scannerHint');
@@ -757,16 +670,12 @@ function stopScanner(){
 $('#btnScan').addEventListener('click', startScanner);
 $('#btnCloseScanner').addEventListener('click', stopScanner);
 
-/* =========================================================
-   مدیریت بارکد (هسته اصلی)
-   ========================================================= */
 async function handleBarcode(code){
   const p = await idbGet('products', code);
   if(p){
     addToCart(p);
     toast(`✅ ${p.name} اضافه شد`);
   }else{
-    // کالای ناشناس → ثبت سریع
     const name = prompt('کالای جدید! نام کالا را وارد کنید:\nبارکد: ' + code);
     if(!name) return;
     const buy = parseInt(prompt('قیمت خرید (تومان):') || '0', 10);
@@ -780,9 +689,7 @@ async function handleBarcode(code){
   }
 }
 
-/* =========================================================
-   سبد خرید
-   ========================================================= */
+/* ===== سبد خرید ===== */
 function addToCart(p){
   const ex = state.cart.find(i => i.barcode === p.barcode);
   if(ex) ex.qty += 1;
@@ -797,9 +704,7 @@ function changeQty(bc, delta){
   renderCart();
 }
 function cartTotal(){ return state.cart.reduce((s,i) => s + i.priceSell * i.qty, 0); }
-function cartProfit(){
-  return state.cart.reduce((s,i) => s + (i.priceSell - i.priceBuy) * i.qty, 0);
-}
+function cartProfit(){ return state.cart.reduce((s,i) => s + (i.priceSell - i.priceBuy) * i.qty, 0); }
 
 function renderCart(){
   const list = $('#cartList'), empty = $('#cartEmpty'), btn = $('#btnCheckout');
@@ -835,9 +740,7 @@ function renderCart(){
 
 document.addEventListener('click', e => {
   const b = e.target.closest('.qty-btn');
-  if(b){
-    changeQty(b.dataset.bc, b.dataset.act === 'plus' ? 1 : -1);
-  }
+  if(b) changeQty(b.dataset.bc, b.dataset.act === 'plus' ? 1 : -1);
 });
 
 function updateTotalBar(){
@@ -850,9 +753,7 @@ function updateTotalBar(){
   }
 }
 
-/* =========================================================
-   ثبت فاکتور (با انتخاب نوع پرداخت)
-   ========================================================= */
+/* ===== ثبت فاکتور ===== */
 $('#btnCheckout').addEventListener('click', openCheckoutModal);
 $('#btnCheckout2').addEventListener('click', openCheckoutModal);
 $('#btnCloseCheckout').addEventListener('click', () => $('#checkoutModal').classList.remove('active'));
@@ -875,7 +776,6 @@ $('#btnPayNasiye').addEventListener('click', () => {
 async function finalizeInvoice(payType, customerId){
   if(state.cart.length === 0) return;
 
-  // کم کردن موجودی
   for(const it of state.cart){
     const p = await idbGet('products', it.barcode);
     if(p){
@@ -893,15 +793,11 @@ async function finalizeInvoice(payType, customerId){
     createdAt: new Date().toISOString(),
     status: 'pending'
   };
-  const id = await idbPut('invoices', invoice);
+  await idbPut('invoices', invoice);
 
-  // اگر نسیه است، به حساب مشتری اضافه کن
   if(payType === 'nasiye' && customerId){
     const c = await idbGet('customers', customerId);
-    if(c){
-      c.debt = (c.debt || 0) + invoice.total;
-      await idbPut('customers', c);
-    }
+    if(c){ c.debt = (c.debt || 0) + invoice.total; await idbPut('customers', c); }
   }
 
   state.cart = [];
@@ -909,16 +805,17 @@ async function finalizeInvoice(payType, customerId){
   await loadProducts();
   await loadInvoices();
   await loadCustomers();
+  renderDashboard();      // ← به‌روزرسانی داشبورد
+  renderReport('today');  // ← به‌روزرسانی گزارش
   $('#checkoutModal').classList.remove('active');
   toast(`🧾 فاکتور ${payType === 'nasiye' ? 'نسیه' : payType === 'card' ? 'کارتی' : 'نقدی'} ثبت شد`);
 }
 
-/* =========================================================
-   مشتری‌های نسیه
-   ========================================================= */
+/* ===== مشتری‌ها ===== */
 async function loadCustomers(){
   state.customers = await idbAll('customers');
   renderCustomers();
+  renderDashboard();
 }
 function renderCustomers(){
   const box = $('#customerList');
@@ -956,7 +853,6 @@ $('#btnSaveCustomer').addEventListener('click', async () => {
   await loadCustomers();
   toast('💾 مشتری ذخیره شد');
 });
-
 function openCustomerModal(){
   const box = $('#customerModalList');
   box.innerHTML = '';
@@ -985,26 +881,12 @@ function openCustomerModal(){
 }
 $('#btnCloseCustomer').addEventListener('click', () => $('#customerModal').classList.remove('active'));
 
-/* =========================================================
-   کالاها
-   ========================================================= */
+/* ===== کالاها ===== */
 async function loadProducts(){
   state.products = await idbAll('products');
   renderProducts();
   renderDashboard();
-  renderCartStockWarnings();
 }
-
-function renderCartStockWarnings(){
-  // اگر کالایی در سبد هست و موجودی کافی نیست، هشدار بده
-  state.cart.forEach(it => {
-    const p = state.products.find(x => x.barcode === it.barcode);
-    if(p && p.stock < it.qty){
-      toast(`⚠️ موجودی ${p.name} کافی نیست (${fmtNum(p.stock)} عدد)`, true);
-    }
-  });
-}
-
 function renderProducts(filter = ''){
   const list = $('#productList');
   list.innerHTML = '';
@@ -1013,19 +895,16 @@ function renderProducts(filter = ''){
     !term || p.name.toLowerCase().includes(term) || p.barcode.includes(term)
   );
   $('#productCount').textContent = fmtNum(items.length);
-
   if(items.length === 0){
     list.innerHTML = '<div class="empty"><div class="icon">📦</div><div class="msg">کالایی یافت نشد</div></div>';
     return;
   }
-
   items.forEach(p => {
     const stock = p.stock || 0;
     const min = p.minStock || state.settings.lowStockThreshold;
     let stockClass = 'stock-ok', stockText = `موجودی: ${fmtNum(stock)}`;
     if(stock === 0){ stockClass = 'stock-out'; stockText = '⚠️ ناموجود'; }
     else if(stock <= min){ stockClass = 'stock-low'; stockText = `⚠️ موجودی: ${fmtNum(stock)} (کم)`; }
-
     const li = document.createElement('li');
     li.className = 'list-item';
     li.innerHTML = `
@@ -1041,19 +920,16 @@ function renderProducts(filter = ''){
       </div>`;
     list.appendChild(li);
   });
-
   list.querySelectorAll('[data-edit]').forEach(b => {
     b.addEventListener('click', async () => {
       const p = await idbGet('products', b.dataset.edit);
       if(!p) return;
-      // پر کردن فرم
       $('#pName').value = p.name;
       $('#pBarcode').value = p.barcode;
       $('#pBuy').value = p.priceBuy;
       $('#pSell').value = p.priceSell;
       $('#pStock').value = p.stock;
       $('#pMin').value = p.minStock || state.settings.lowStockThreshold;
-      // رفتن به تب افزودن
       document.querySelectorAll('.tabs button[data-tab="products-add"]').forEach(b2 => b2.click());
     });
   });
@@ -1062,11 +938,11 @@ function renderProducts(filter = ''){
       if(!confirm('حذف این کالا؟')) return;
       await idbDel('products', b.dataset.del);
       await loadProducts();
+      renderDashboard();  // ← به‌روزرسانی داشبورد
       toast('کالا حذف شد');
     });
   });
 }
-
 $('#btnSaveProduct').addEventListener('click', async () => {
   const name = $('#pName').value.trim();
   const barcode = $('#pBarcode').value.trim();
@@ -1079,21 +955,16 @@ $('#btnSaveProduct').addEventListener('click', async () => {
   $('#pName').value = ''; $('#pBarcode').value = ''; $('#pBuy').value = '';
   $('#pSell').value = ''; $('#pStock').value = ''; $('#pMin').value = '';
   await loadProducts();
+  renderDashboard();  // ← به‌روزرسانی داشبورد
   toast('💾 کالا ذخیره شد');
 });
-
-/* جستجو */
 $('#searchProduct').addEventListener('input', e => renderProducts(e.target.value));
-
-/* افزودن دستی بارکد */
 $('#btnManualAdd').addEventListener('click', async () => {
   const code = $('#manualBarcode').value.trim();
   if(!code){ toast('بارکد را وارد کنید', true); return; }
   $('#manualBarcode').value = '';
   await handleBarcode(code);
 });
-
-/* ورود کالا (خرید از عمده‌فروش) */
 $('#btnStockIn').addEventListener('click', async () => {
   const bc = $('#inBarcode').value.trim();
   const qty = parseInt($('#inQty').value, 10) || 0;
@@ -1106,18 +977,16 @@ $('#btnStockIn').addEventListener('click', async () => {
   await idbPut('products', p);
   $('#inBarcode').value = ''; $('#inQty').value = ''; $('#inPrice').value = '';
   await loadProducts();
+  renderDashboard();  // ← به‌روزرسانی داشبورد
   toast(`📥 ${fmtNum(qty)} عدد به ${p.name} اضافه شد`);
 });
 
-/* =========================================================
-   فاکتورها
-   ========================================================= */
+/* ===== فاکتورها ===== */
 async function loadInvoices(){
   state.invoices = await idbAll('invoices');
   renderInvoices();
   renderDashboard();
 }
-
 function renderInvoices(){
   const box = $('#invoiceList');
   box.innerHTML = '';
@@ -1151,7 +1020,6 @@ function renderInvoices(){
     b.addEventListener('click', () => sendInvoice(Number(b.dataset.send)));
   });
 }
-
 async function sendInvoice(id){
   const inv = await idbGet('invoices', id);
   if(!inv) return;
@@ -1166,43 +1034,37 @@ async function sendInvoice(id){
     toast('ارسال ناموفق', true);
   }
 }
-
 $('#btnSync').addEventListener('click', async () => {
   toast('در حال همگام‌سازی...');
   await new Promise(r => setTimeout(r, 1000));
   await loadProducts();
   await loadInvoices();
   await loadCustomers();
+  renderDashboard();
+  renderReport('today');
   toast('✅ همگام‌سازی انجام شد');
 });
 
-/* =========================================================
-   داشبورد
-   ========================================================= */
+/* ===== داشبورد ===== */
 function renderDashboard(){
   $('#todayDate').textContent = new Date().toLocaleDateString('fa-IR');
   const today = todayKey();
   const month = monthKey();
-
   const todayInvs = state.invoices.filter(i => i.createdAt.slice(0,10) === today);
   const monthInvs = state.invoices.filter(i => i.createdAt.slice(0,7) === month);
-
   const todaySales = todayInvs.reduce((s,i) => s + i.total, 0);
   const todayProfit = todayInvs.reduce((s,i) => s + i.profit, 0);
   const monthSales = monthInvs.reduce((s,i) => s + i.total, 0);
-
   $('#todaySales').textContent = fmt(todaySales);
   $('#todayCount').textContent = fmtNum(todayInvs.length) + ' فاکتور';
   $('#todayProfit').textContent = fmt(todayProfit);
   $('#monthSales').textContent = fmt(monthSales);
   $('#monthCount').textContent = fmtNum(monthInvs.length) + ' فاکتور';
-
   const debtCustomers = state.customers.filter(c => (c.debt||0) > 0);
   const totalDebt = debtCustomers.reduce((s,c) => s + c.debt, 0);
   $('#totalDebt').textContent = fmt(totalDebt);
   $('#debtCount').textContent = fmtNum(debtCustomers.length) + ' مشتری';
 
-  // کالاهای رو به اتمام
   const lowBox = $('#lowStockList');
   lowBox.innerHTML = '';
   const lowItems = state.products.filter(p => (p.stock||0) <= (p.minStock || state.settings.lowStockThreshold));
@@ -1228,7 +1090,6 @@ function renderDashboard(){
     }
   }
 
-  // آخرین فاکتورها
   const recBox = $('#recentInvoices');
   recBox.innerHTML = '';
   const recent = [...state.invoices].reverse().slice(0, 5);
@@ -1247,33 +1108,25 @@ function renderDashboard(){
   }
 }
 
-/* =========================================================
-   گزارش‌ها
-   ========================================================= */
+/* ===== گزارش ===== */
 function renderReport(period = 'today'){
   const box = $('#reportContent');
   let from, to = new Date().toISOString().slice(0,10), label;
   if(period === 'today'){ from = todayKey(); label = 'امروز'; }
   else if(period === 'week'){ from = weekStart(); label = 'این هفته'; }
   else { from = monthKey() + '-01'; label = 'این ماه'; }
-
   const invs = state.invoices.filter(i => {
     const d = i.createdAt.slice(0,10);
     return d >= from && d <= to;
   });
-
   const totalSales = invs.reduce((s,i) => s + i.total, 0);
   const totalProfit = invs.reduce((s,i) => s + i.profit, 0);
   const totalItems = invs.reduce((s,i) => s + i.items.reduce((ss,it) => ss + it.qty, 0), 0);
-
-  // پرفروش‌ترین کالا
   const productSales = {};
   invs.forEach(inv => inv.items.forEach(it => {
     productSales[it.name] = (productSales[it.name] || 0) + it.qty * it.priceSell;
   }));
-  const topProducts = Object.entries(productSales)
-    .sort((a,b) => b[1] - a[1]).slice(0, 5);
-
+  const topProducts = Object.entries(productSales).sort((a,b) => b[1] - a[1]).slice(0, 5);
   box.innerHTML = `
     <div class="report-row"><span class="label">بازه</span><span class="value">${label}</span></div>
     <div class="report-row"><span class="label">تعداد فاکتور</span><span class="value">${fmtNum(invs.length)}</span></div>
@@ -1281,7 +1134,6 @@ function renderReport(period = 'today'){
     <div class="report-row"><span class="label">سود خالص</span><span class="value" style="color:var(--success);">${fmt(totalProfit)}</span></div>
     <div class="report-row"><span class="label">تعداد کالای فروخته‌شده</span><span class="value">${fmtNum(totalItems)}</span></div>
   `;
-
   if(topProducts.length > 0){
     const title = document.createElement('div');
     title.className = 'card-title';
@@ -1297,9 +1149,7 @@ function renderReport(period = 'today'){
   }
 }
 
-/* =========================================================
-   پشتیبان‌گیری و ورودی
-   ========================================================= */
+/* ===== پشتیبان‌گیری ===== */
 function downloadFile(content, filename, type='application/json'){
   const blob = new Blob([content], {type});
   const url = URL.createObjectURL(blob);
@@ -1307,7 +1157,6 @@ function downloadFile(content, filename, type='application/json'){
   a.href = url; a.download = filename; a.click();
   URL.revokeObjectURL(url);
 }
-
 $('#btnExportJSON').addEventListener('click', async () => {
   const data = {
     exportedAt: new Date().toISOString(),
@@ -1317,10 +1166,9 @@ $('#btnExportJSON').addEventListener('click', async () => {
     invoices: await idbAll('invoices'),
     customers: await idbAll('customers')
   };
-  downloadFile(JSON.stringify(data, null, 2), `hesabyar-backup-${todayKey()}.json`);
+  downloadFile(JSON.stringify(data, null, 2), `kaseb-backup-${todayKey()}.json`);
   toast('📤 فایل پشتیبان دانلود شد');
 });
-
 $('#btnExportProductsCSV').addEventListener('click', async () => {
   const products = await idbAll('products');
   const headers = ['barcode','name','priceBuy','priceSell','stock','minStock'];
@@ -1331,7 +1179,6 @@ $('#btnExportProductsCSV').addEventListener('click', async () => {
   downloadFile(csv, `products-${todayKey()}.csv`, 'text/csv;charset=utf-8');
   toast('📤 خروجی CSV کالاها دانلود شد');
 });
-
 $('#btnExportInvoicesCSV').addEventListener('click', async () => {
   const invs = await idbAll('invoices');
   const headers = ['id','createdAt','total','profit','payType','items'];
@@ -1345,7 +1192,6 @@ $('#btnExportInvoicesCSV').addEventListener('click', async () => {
   downloadFile(csv, `invoices-${todayKey()}.csv`, 'text/csv;charset=utf-8');
   toast('📤 خروجی CSV فاکتورها دانلود شد');
 });
-
 $('#btnImportJSON').addEventListener('click', () => {
   const input = document.createElement('input');
   input.type = 'file'; input.accept = '.json,application/json';
@@ -1367,7 +1213,6 @@ $('#btnImportJSON').addEventListener('click', () => {
   };
   input.click();
 });
-
 $('#btnImportProductsCSV').addEventListener('click', () => {
   const input = document.createElement('input');
   input.type = 'file'; input.accept = '.csv,text/csv';
@@ -1397,6 +1242,7 @@ $('#btnImportProductsCSV').addEventListener('click', () => {
         }
       }
       await loadProducts();
+      renderDashboard();
       toast(`📥 ${fmtNum(count)} کالا وارد شد`);
     }catch(err){
       toast('خطا در خواندن فایل', true);
@@ -1404,7 +1250,6 @@ $('#btnImportProductsCSV').addEventListener('click', () => {
   };
   input.click();
 });
-
 function parseCSVLine(line){
   const res = []; let cur = ''; let inQ = false;
   for(let i=0; i<line.length; i++){
@@ -1420,9 +1265,7 @@ function parseCSVLine(line){
   return res;
 }
 
-/* =========================================================
-   تنظیمات
-   ========================================================= */
+/* ===== تنظیمات ===== */
 async function loadSettings(){
   const s = await idbGet('settings', 'main');
   if(s && s.value) state.settings = { ...state.settings, ...s.value };
@@ -1436,9 +1279,7 @@ $('#btnSaveSettings').addEventListener('click', async () => {
   toast('💾 تنظیمات ذخیره شد');
 });
 
-/* =========================================================
-   وضعیت آنلاین/آفلاین
-   ========================================================= */
+/* ===== آنلاین/آفلاین ===== */
 function updateOnlineStatus(){
   const dot = $('#statusDot'), txt = $('#statusText');
   if(navigator.onLine){
@@ -1450,9 +1291,7 @@ function updateOnlineStatus(){
 window.addEventListener('online', () => { updateOnlineStatus(); toast('🌐 اتصال برقرار شد'); });
 window.addEventListener('offline', () => { updateOnlineStatus(); toast('⚠️ آفلاین — همه چیز کار می‌کند', true); });
 
-/* =========================================================
-   بارگذاری کامل
-   ========================================================= */
+/* ===== بارگذاری کامل ===== */
 async function reloadAll(){
   await loadSettings();
   await loadProducts();
@@ -1466,8 +1305,6 @@ async function reloadAll(){
 (async function init(){
   await openDB();
   await reloadAll();
-
-  // داده نمونه اگر خالی بود
   if(state.products.length === 0){
     const demo = [
       { barcode:'6260000000001', name:'شیر پرچرب ۱ لیتری', priceBuy:21000, priceSell:25000, stock:12, minStock:5 },
@@ -1479,7 +1316,6 @@ async function reloadAll(){
     for(const p of demo) await idbPut('products', p);
     await loadProducts();
   }
-
   if('serviceWorker' in navigator){
     navigator.serviceWorker.register('./sw.js').catch(()=>{});
   }
